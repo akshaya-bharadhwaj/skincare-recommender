@@ -1,0 +1,6 @@
+# Amazon states no licence for this dataset, so data is rebuilt locally and never committed.
+data/
+.env
+__pycache__/
+.pytest_cache/
+.venv/

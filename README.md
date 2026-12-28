@@ -3,7 +3,7 @@
 Recommends skincare and haircare for sensitive skin and scalps, checks ingredient lists in code,
 and backs each pick with real reviews. It suggests products only; it does not diagnose or treat.
 
-**Status:** steps 1 and 2 of 6 (clean data tables, ingredient rules) are done.
+**Status:** steps 1 to 3 of 6 (clean data tables, ingredient rules, search) are done.
 
 ## Run it
 
@@ -13,6 +13,8 @@ pip install -r requirements.txt
 python scripts/00_download.py         # about 3.7 GB
 python scripts/01_build_products.py   # data/processed/products.parquet
 python scripts/02_build_reviews.py    # data/processed/reviews.parquet
+python scripts/03_build_index.py      # embeddings, 10+ minutes on a CPU; can be stopped and restarted
+python scripts/04_try_search.py       # 10 sample questions
 pytest
 ```
 
@@ -27,6 +29,15 @@ pytest
 `src/recommender/rules.py` flags added fragrance, scent chemicals and flavors, essential oils, drying alcohols and sulfate
 cleansers, and returns `avoid`, `ok` or `unverified`. The LLM never makes this decision. `tests/data/labeled_lists.json`
 holds 57 hand-labeled lists: 28 used while writing the rules and 29 drawn afterwards to check them.
+
+## Search
+
+`src/recommender/search.py` filters by price, type and ingredients, then combines four rankings (product meaning, review
+meaning, BM25 keywords, and average rating) with reciprocal rank fusion.
+
+A "fragrance-free" request shows strict matches first. If there are fewer than three, it fills the gap with products that
+only pass by their label, each with a warning. A product also gets a warning when 15% or more of its reviews describe a
+scent, because the ingredient list may be out of date.
 
 ## Known limits
 

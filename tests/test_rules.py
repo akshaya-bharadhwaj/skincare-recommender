@@ -60,3 +60,11 @@ def test_garbled_scan_is_low_confidence():
 def test_unknown_group_is_an_error():
     with pytest.raises(ValueError):
         rules.check(["Water"], {"parabens"})
+
+
+@pytest.mark.parametrize("review, expected", [
+    ("This smells amazing", True), ("I love the scent", True), ("Smells like lemons", True),
+    ("It has no scent, works great", False), ("Doesn't smell like anything", False), ("Works well", False),
+])
+def test_describes_scent(review, expected):
+    assert rules.describes_scent(review) is expected

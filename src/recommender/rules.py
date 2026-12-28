@@ -38,7 +38,7 @@ _AROMATIC_PLANTS = (
 _BARE_PLANT = r"^(?:organic )?(?:mentha|lavandula|melaleuca|eucalyptus|pelargonium|rosmarinus|citrus|cymbopogon)(?: \w+){1,2}$(?<!extract)(?<!water)(?<!juice)(?<!powder)(?<!leaf)(?<!fruit)"
 
 _RULES = {
-    "fragrance": r"fragr[aáâ]n(?!s\b)|parfum|\bparfin fragr|perfum",
+    "fragrance": r"fragr[aáâ]n(?!s\b)|parf?um|perfum",
     "scent_ingredient": (
         r"linalo+l|linalyl|limonene|citronell?[oa]l|\bcitronel\b|geraniol|geranyl|eugen[oy]l|\bcitral\b|coumarin"
         r"|cinnamal(?:dehyde)?|cinnamyl alcohol|cinnamic aldehyde|farnesol|benzyl (?:salicylate|benzoate)"
@@ -92,3 +92,28 @@ def check(items, avoid, confidence="high"):
     if reasons:
         return "avoid", reasons
     return ("ok" if confidence == "high" else "unverified"), []
+
+
+# Labels can be out of date, so reviewers are a second check on "fragrance-free".
+_PRAISE = r"good|great|nice|amazing|wonderful|heavenly|lovely|delicious|fantastic|incredible|divine|fresh|clean|strong|overpowering|overwhelming"
+_MENTIONS_SCENT = re.compile(
+    rf"(?:smells?|scent|fragrance|aroma)\s+(?:is |was |are )?(?:so |really |very |absolutely |just |pretty |super )*(?:{_PRAISE})"
+    r"|(?:love|like|nice|great|good|pleasant|wonderful|amazing|strong|lovely|light|subtle|fresh)[ -](?:the |its |this )?(?:\w+ )?(?:smell|scent|fragrance|aroma)"
+    r"|smells? like", re.I)
+_DENIES_SCENT = re.compile(r"\b(?:no|not|without|zero|free)\b[^.]{0,25}(?:smell|scent|fragran)|n't[^.]{0,25}(?:smell|scent|fragran)", re.I)
+_CLAIMS_UNSCENTED = re.compile(r"unscented|frag(?:rance)?[ -]free|no added scent", re.I)
+
+
+def describes_scent(review):
+    return bool(_MENTIONS_SCENT.search(review)) and not _DENIES_SCENT.search(review)
+
+
+def reviewers_smell_it(title, scent_reviews, review_count):
+    """True if enough reviewers describe a scent to doubt a clean ingredient list.
+
+    Amazon pools reviews across versions, so an item sold as "unscented" can carry reviews of
+    its scented version. Those titles are trusted when the ingredient list is also clean.
+    """
+    if _CLAIMS_UNSCENTED.search(title):
+        return False
+    return scent_reviews >= 3 and scent_reviews / review_count >= 0.15

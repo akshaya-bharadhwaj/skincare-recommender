@@ -17,7 +17,7 @@ _SIZE = re.compile(r"\(?\bpacks? of \d+\)?|\b\d+[- ](?:pack|count|ct)\b|\b\d+(?:
 _EXCLUDED = re.compile(r"slimming|diarrhea|fat[- ]burn|cellulite|breast (?:enlarg|enhanc|size|lift|firm)|lift the breast|pheromone|(?:skin )?(?:bleach|whiten|lighten)ing", re.I)
 
 # First match wins, so specific types come before general ones.
-_TYPES = {
+TYPE_RULES = {
     "Hair Care": [
         ("dry shampoo", r"dry shampoo"),
         ("leave-in", r"leave[- ]?in|detangl"),
@@ -45,7 +45,7 @@ _TYPES = {
         ("moisturizer", r"moistur|lotion|cream|creme|crème|balm|butter|hydrat|gel|ointment|emulsion"),
     ],
 }
-_TYPES = {g: [(n, re.compile(p, re.I)) for n, p in rules] for g, rules in _TYPES.items()}
+TYPE_RULES = {g: [(n, re.compile(p, re.I)) for n, p in rules] for g, rules in TYPE_RULES.items()}
 
 
 def in_scope(categories):
@@ -65,7 +65,7 @@ def is_excluded(title):
 def product_type(group, title, categories=()):
     """Use the title first, then Amazon's most specific category."""
     for text in (title, " ".join(reversed(categories[2:]))):
-        for name, pattern in _TYPES[group]:
+        for name, pattern in TYPE_RULES[group]:
             if pattern.search(text):
                 return name
     return "other"

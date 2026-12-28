@@ -21,7 +21,7 @@ def ask_json(instructions, content, schema, timeout=40):
     body = json.dumps({
         "systemInstruction": {"parts": [{"text": instructions}]},
         "contents": [{"role": "user", "parts": [{"text": content}]}],
-        "generationConfig": {"responseFormat": {"text": {"mimeType": "application/json", "schema": schema}}},
+        "generationConfig": {"responseMimeType": "application/json", "responseJsonSchema": schema},
     }).encode()
     request = urllib.request.Request(URL.format(model=MODEL), data=body, method="POST",
                                      headers={"Content-Type": "application/json", "x-goog-api-key": key})

@@ -23,6 +23,8 @@ def show(answer):
             print(f"   - {p.drawback}\n     {p.drawback_quote['rating']}/5: \"{p.drawback_quote['text']}\"")
     for note in answer.notes:
         print("\nNote:", note)
+    if answer.llm_error:
+        print("  [llm]", answer.llm_error[:200])
     for b in answer.blocked:
         print("  [blocked]", b)
 

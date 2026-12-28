@@ -46,6 +46,7 @@ def test_good_answer_passes_and_carries_the_review_id():
     reply(quotes=[{"review": "R9", "text": "this lotion didn't sting at all"}]),         # made-up review
     reply(fit="This treats eczema."),                                                     # medical claim
     reply(fit="It is fragrance-free and only $5."),                                       # facts the code owns
+    reply(fit="Many people with eczema like it."),                                        # one review isn't many
     reply(quotes=[]),
 ])
 def test_bad_explanations_never_reach_the_user(bad):
@@ -57,7 +58,7 @@ def test_bad_explanations_never_reach_the_user(bad):
 def test_made_up_product_is_removed():
     bad = reply(product="P7")
     result = run(bad, bad)
-    assert result.picks == [] and "P7 is not one of the products" in result.blocked
+    assert [p.fit for p in result.picks] == [None] and "P7 is not one of the products" in result.blocked
 
 
 def test_llm_gets_one_chance_to_fix_a_mistake():
@@ -91,3 +92,18 @@ def test_backup_reader():
     assert intent == "recommend"
     assert request == Request(request.text, "Hair Care", ["leave-in"], 25.0, True, {"sulfate"})
     assert understand_without_llm("how do I treat my infected cut")[0] == "medical"
+    assert understand_without_llm("write a poem about cats")[0] == "off_topic"
+
+
+def test_cure_stories_are_not_quoted():
+    reviews = {"R1": {"text": "It cleared up my rosacea in a week."}}
+    assert "curing" in answer.quote_problem({"review": "R1", "text": "It cleared up my rosacea"}, reviews)
+
+
+def test_long_reviews_end_on_a_sentence():
+    assert answer.shorten("One two three. " * 50, 100).endswith("three.")
+
+
+def test_mentioning_a_condition_adds_a_note():
+    result = answer.recommend("lotion for my eczema", FakeSearcher(), ask=fake_llm(FILTERS, reply()))
+    assert answer.CONDITION_NOTE in result.notes

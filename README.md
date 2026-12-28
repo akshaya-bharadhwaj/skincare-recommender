@@ -3,7 +3,7 @@
 Recommends skincare and haircare for sensitive skin and scalps, checks ingredient lists in code,
 and backs each pick with real reviews. It suggests products only; it does not diagnose or treat.
 
-**Status:** steps 1 to 3 of 6 (clean data tables, ingredient rules, search) are done.
+**Status:** steps 1 to 4 of 6 (clean data tables, ingredient rules, search, LLM answers) are done.
 
 ## Run it
 
@@ -15,6 +15,8 @@ python scripts/01_build_products.py   # data/processed/products.parquet
 python scripts/02_build_reviews.py    # data/processed/reviews.parquet
 python scripts/03_build_index.py      # embeddings, 10+ minutes on a CPU; can be stopped and restarted
 python scripts/04_try_search.py       # 10 sample questions
+export GEMINI_API_KEY=your-key        # free key from Google AI Studio
+python scripts/05_ask.py 'fragrance-free lotion under $20'
 pytest
 ```
 
@@ -39,8 +41,20 @@ A "fragrance-free" request shows strict matches first. If there are fewer than t
 only pass by their label, each with a warning. A product also gets a warning when 15% or more of its reviews describe a
 scent, because the ingredient list may be out of date.
 
+## LLM answers
+
+Gemini turns the question into filters and explains the products that search picked. It never chooses which products
+qualify. Before anything is shown, `src/recommender/answer.py` checks that:
+
+- every product and quote is real, and each quote is word for word in a review of that product;
+- the text makes no medical, price or ingredient claims, and doesn't say "many" based on one review.
+
+Gemini gets one retry with the list of problems. Whatever still fails is removed. Medical questions get no products. If the
+free quota runs out, the app shows plain search results.
+
 ## Known limits
 
 - Most Amazon listings have no ingredient list, so the catalog covers a small share of products.
 - `list_confidence = low` marks short lists that may only name highlights. They are never used to say an ingredient is absent.
+- The checks prove a quote is real, not that the sentence above it is a fair summary.
 - Open Beauty Facts text is read from photos and has some spelling errors. Formulas change, so users should check the label.

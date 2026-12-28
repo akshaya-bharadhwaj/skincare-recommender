@@ -8,6 +8,7 @@ from collections import Counter
 
 MIN_ITEMS = 6
 MIN_KNOWN_SHARE = 0.6
+MIN_EXACT_SHARE = 0.5
 
 # Word pieces that show up in cosmetic (INCI) ingredient names.
 _PIECES = re.compile(
@@ -91,13 +92,19 @@ def _read_list(text, vocabulary):
     return items, check(items, vocabulary)
 
 
-def confidence(items):
+def confidence(items, vocabulary=None):
     """'high' if the list looks like a full label, 'low' if it may only name the highlights.
 
     Short lists such as "shea butter, coconut oil, argan oil" can be a complete balm or
     just the marketing highlights of a cream. We can't tell, so we never use a low-confidence
     list to say that something is absent (for example, "fragrance-free").
     """
+    if vocabulary:
+        # Badly scanned photos give names like "behestrimonium methoute". If most names are not
+        # exact matches, something worth avoiding could be hidden in the garbled part.
+        exact = sum(normalize(i) in vocabulary for i in items) / len(items)
+        if exact < MIN_EXACT_SHARE:
+            return "low"
     first_is_name = len(normalize(items[0]).split()) <= 5
     return "high" if len(items) >= 10 and first_is_name else "low"
 

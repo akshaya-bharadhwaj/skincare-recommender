@@ -8,13 +8,13 @@ SCOPE = {
                   "Hair Loss Products", "Scalp Treatments"},
 }
 # One listing, several products: we can't tell whose ingredient list it is.
-_SET = re.compile(r"\b(?:kit|gift set|set of|bundle|combo|duo|trio|[2-9][- ]piece|[2-9]\s?pc)\b", re.I)
+_SET = re.compile(r"\b(?:kit|(?:gift|travel|value) set|set of|bundle|combo|duo|trio|[2-9][- ]piece|[2-9]\s?pc)\b", re.I)
 _PAIR = re.compile(r"\b(?:shampoo|cleanser)\s*(?:and|&|\+)\s*(?:conditioner|toner)\b", re.I)
 _TWO_IN_ONE = re.compile(r"\b[2-5]\s?-?\s?in\s?-?\s?(?:1|one)\b", re.I)
 _SIZE = re.compile(r"\(?\bpacks? of \d+\)?|\b\d+[- ](?:pack|count|ct)\b|\b\d+(?:\.\d+)?\s*(?:fl\.?\s*)?(?:oz|ounces?|ml|g|grams?|l|liters?)\b\.?", re.I)
 
 # Not a sensible recommendation for sensitive skin, whatever the ingredients say.
-_EXCLUDED = re.compile(r"slimming|fat[- ]burn|cellulite|breast (?:enlarg|enhanc|size|lift|firm)|lift the breast|pheromone|(?:skin )?(?:bleach|whiten|lighten)ing", re.I)
+_EXCLUDED = re.compile(r"slimming|diarrhea|fat[- ]burn|cellulite|breast (?:enlarg|enhanc|size|lift|firm)|lift the breast|pheromone|(?:skin )?(?:bleach|whiten|lighten)ing", re.I)
 
 # First match wins, so specific types come before general ones.
 _TYPES = {

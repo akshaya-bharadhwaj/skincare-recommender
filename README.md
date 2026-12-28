@@ -3,7 +3,7 @@
 Recommends skincare and haircare for sensitive skin and scalps, checks ingredient lists in code,
 and backs each pick with real reviews. It suggests products only; it does not diagnose or treat.
 
-**Status:** step 1 of 6 (clean data tables) is done.
+**Status:** steps 1 and 2 of 6 (clean data tables, ingredient rules) are done.
 
 ## Run it
 
@@ -21,6 +21,12 @@ pytest
 - [Amazon Reviews 2023](https://amazon-reviews-2023.github.io), McAuley Lab. Prices and reviews end in September 2023.
   The page states no licence, so this repo has the build scripts and not the data.
 - Contains data from [Open Beauty Facts](https://world.openbeautyfacts.org), available under the Open Database License.
+
+## Ingredient rules
+
+`src/recommender/rules.py` flags added fragrance, scent chemicals and flavors, essential oils, drying alcohols and sulfate
+cleansers, and returns `avoid`, `ok` or `unverified`. The LLM never makes this decision. `tests/data/labeled_lists.json`
+holds 57 hand-labeled lists: 28 used while writing the rules and 29 drawn afterwards to check them.
 
 ## Known limits
 

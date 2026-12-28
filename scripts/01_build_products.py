@@ -78,7 +78,7 @@ def main():
             "group": group, "product_type": catalog.product_type(group, p["title"], p["categories"]),
             "price_2023": to_price(p["price"]), "avg_rating": p["average_rating"],
             "rating_count": p["rating_number"], "ingredient_source": source, "ingredients": items,
-            "list_confidence": ingredients.confidence(items),
+            "list_confidence": ingredients.confidence(items, vocabulary),
             "listing_text": listing,
         })
 

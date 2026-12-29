@@ -217,6 +217,7 @@ def recommend(question, searcher, ask=llm.ask_json, reviews_per_product=5):
             prompt, schema = _prompt(request, products, reviews), answer_schema(products, reviews)
             reply = ask(INSTRUCTIONS, prompt, schema)
             kept, problems = check_reply(reply, products, reviews)
+            skipped = [s["product"] for s in reply["skipped"]]
             if problems:  # one chance to fix it, told exactly what was wrong
                 blocked += problems
                 reply = ask(INSTRUCTIONS, prompt + f"\n\nYour last answer:\n{json.dumps(reply)}\n\nFix these problems:\n- " + "\n- ".join(problems), schema)
@@ -224,8 +225,8 @@ def recommend(question, searcher, ask=llm.ask_json, reviews_per_product=5):
                 blocked += [f"after retry: {p}" for p in problems]
             skipped = [s["product"] for s in reply["skipped"]]
         except llm.LLMUnavailable as problem:
-            error = str(problem)
-            kept = None
+            if kept is None:  # if only the retry failed, what passed the first check is still good
+                error = str(problem)
     if kept is None:
         notes.append("The explanation service is busy, so these are plain search results.")
         return Answer(picks=[Pick(r.product, r.warnings) for r in results[:3]], notes=notes, blocked=blocked, request=request, llm_error=error)

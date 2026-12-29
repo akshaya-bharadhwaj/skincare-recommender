@@ -116,3 +116,15 @@ def test_blocks_quotes_that_say_a_condition_improved():
     assert check("cradle cap type patches and this has helped a lot")
     assert check("I have eczema and this feels light on my skin") is None
     assert check("It did not help my dandruff at all") is None
+
+
+def test_a_failed_retry_keeps_what_already_passed():
+    replies = [FILTERS, reply(drawback="Many people find it greasy.")]
+
+    def ask(*args):
+        if not replies:
+            raise llm.LLMUnavailable("timed out")
+        return replies.pop(0)
+    result = answer.recommend("lotion?", FakeSearcher(), ask=ask)
+    assert result.picks[0].fit == GOOD["fit"] and result.picks[0].drawback is None
+    assert result.llm_error is None

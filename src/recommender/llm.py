@@ -7,14 +7,15 @@ import urllib.request
 
 MODEL = os.environ.get("GEMINI_MODEL", "gemini-3.1-flash-lite")
 URL = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
-RETRY_AFTER = (2, 6)  # seconds to wait before the second and third try
+RETRY_AFTER = (1, 3)  # seconds to wait before the second and third try
+TIMEOUT = 8  # a normal reply takes 1 to 3 seconds; now and then one never comes, and asking again is faster
 
 
 class LLMUnavailable(Exception):
     """No key, no quota left, or Gemini is down. The app falls back to plain search."""
 
 
-def ask_json(instructions, content, schema, timeout=40):
+def ask_json(instructions, content, schema, timeout=TIMEOUT):
     key = os.environ.get("GEMINI_API_KEY")
     if not key:
         raise LLMUnavailable("GEMINI_API_KEY is not set")

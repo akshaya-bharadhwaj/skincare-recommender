@@ -11,9 +11,9 @@ from recommender.answer import MEDICAL_REPLY, OFF_TOPIC_REPLY, recommend
 from recommender.search import Searcher
 
 EXAMPLES = [
-    "Fragrance-free moisturizer for dry, sensitive skin under $20",
+    "Lightweight gel moisturizer for oily skin under $25",
     "Sulfate-free shampoo for curly, frizzy hair",
-    "Sunscreen for sensitive skin with no white cast",
+    "Fragrance-free sunscreen with no white cast",
 ]
 QUESTIONS_PER_VISIT = 15  # one visitor shouldn't use up the free daily quota
 DATA = Path(__file__).parent / "data/processed"
@@ -37,7 +37,7 @@ header[data-testid=stHeader] {background: transparent}
 @media (max-width: 640px) {.st-key-top {padding-top: 3.5rem} .st-key-top h1 {font-size: 1.8rem} [class*=st-key-pick] {padding: 1rem}}
 </style>"""
 
-st.set_page_config(page_title="Sensitive skin and scalp recommender", layout="centered")
+st.set_page_config(page_title="Skincare and haircare finder", layout="centered")
 
 try:
     os.environ.setdefault("GEMINI_API_KEY", st.secrets["GEMINI_API_KEY"])
@@ -132,11 +132,11 @@ if "question" not in st.session_state:
     st.session_state.question, st.session_state.asked = "", 0
 
 with st.container(key="top"):
-    st.title("Skincare and haircare for sensitive skin and scalps", anchor=False)
+    st.title("Find skincare and haircare that suits you", anchor=False)
     st.markdown("Say what you need. The app reads the ingredient lists and shows you what reviewers said, good and bad.")
     with st.form("ask", border=False):
         typed = st.text_input("What are you looking for?", value=st.session_state.question, max_chars=300,
-                              placeholder="Fragrance-free shampoo for a dry, itchy scalp")
+                              placeholder="Vitamin C serum for dull skin")
         if st.form_submit_button("Find products", type="primary"):
             st.session_state.question = typed.strip()
             st.session_state.asked += 1

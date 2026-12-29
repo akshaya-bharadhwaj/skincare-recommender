@@ -1,4 +1,4 @@
-"""Flag ingredients that people with sensitive skin or scalps often want to avoid.
+"""Flag ingredients that people often want to avoid.
 
 These rules describe what is on a label. They do not say a product is safe for someone.
 """

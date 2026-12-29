@@ -1,0 +1,197 @@
+{
+ "hair-02": {
+  "A": "combined",
+  "B": "top_rated",
+  "split": "held_out"
+ },
+ "hair-04": {
+  "A": "top_rated",
+  "B": "combined",
+  "split": "held_out"
+ },
+ "hair-06": {
+  "A": "top_rated",
+  "B": "combined",
+  "split": "held_out"
+ },
+ "hair-08": {
+  "A": "combined",
+  "B": "top_rated",
+  "split": "held_out"
+ },
+ "hair-15": {
+  "A": "combined",
+  "B": "top_rated",
+  "split": "held_out"
+ },
+ "hair-17": {
+  "A": "combined",
+  "B": "top_rated",
+  "split": "held_out"
+ },
+ "skin-01": {
+  "A": "combined",
+  "B": "top_rated",
+  "split": "held_out"
+ },
+ "skin-09": {
+  "A": "top_rated",
+  "B": "combined",
+  "split": "held_out"
+ },
+ "skin-12": {
+  "A": "top_rated",
+  "B": "combined",
+  "split": "held_out"
+ },
+ "skin-14": {
+  "A": "combined",
+  "B": "top_rated",
+  "split": "held_out"
+ },
+ "skin-17": {
+  "A": "combined",
+  "B": "top_rated",
+  "split": "held_out"
+ },
+ "skin-20": {
+  "A": "top_rated",
+  "B": "combined",
+  "split": "held_out"
+ },
+ "hair-01": {
+  "A": "top_rated",
+  "B": "combined",
+  "split": "practice"
+ },
+ "hair-03": {
+  "A": "combined",
+  "B": "top_rated",
+  "split": "practice"
+ },
+ "hair-05": {
+  "A": "top_rated",
+  "B": "combined",
+  "split": "practice"
+ },
+ "hair-07": {
+  "A": "top_rated",
+  "B": "combined",
+  "split": "practice"
+ },
+ "hair-10": {
+  "A": "top_rated",
+  "B": "combined",
+  "split": "practice"
+ },
+ "hair-11": {
+  "A": "combined",
+  "B": "top_rated",
+  "split": "practice"
+ },
+ "hair-12": {
+  "A": "combined",
+  "B": "top_rated",
+  "split": "practice"
+ },
+ "hair-13": {
+  "A": "top_rated",
+  "B": "combined",
+  "split": "practice"
+ },
+ "hair-14": {
+  "A": "combined",
+  "B": "top_rated",
+  "split": "practice"
+ },
+ "hair-16": {
+  "A": "combined",
+  "B": "top_rated",
+  "split": "practice"
+ },
+ "hair-18": {
+  "A": "top_rated",
+  "B": "combined",
+  "split": "practice"
+ },
+ "hair-19": {
+  "A": "top_rated",
+  "B": "combined",
+  "split": "practice"
+ },
+ "hair-20": {
+  "A": "top_rated",
+  "B": "combined",
+  "split": "practice"
+ },
+ "skin-02": {
+  "A": "combined",
+  "B": "top_rated",
+  "split": "practice"
+ },
+ "skin-03": {
+  "A": "top_rated",
+  "B": "combined",
+  "split": "practice"
+ },
+ "skin-04": {
+  "A": "top_rated",
+  "B": "combined",
+  "split": "practice"
+ },
+ "skin-05": {
+  "A": "combined",
+  "B": "top_rated",
+  "split": "practice"
+ },
+ "skin-06": {
+  "A": "combined",
+  "B": "top_rated",
+  "split": "practice"
+ },
+ "skin-07": {
+  "A": "combined",
+  "B": "top_rated",
+  "split": "practice"
+ },
+ "skin-08": {
+  "A": "combined",
+  "B": "top_rated",
+  "split": "practice"
+ },
+ "skin-10": {
+  "A": "top_rated",
+  "B": "combined",
+  "split": "practice"
+ },
+ "skin-11": {
+  "A": "combined",
+  "B": "top_rated",
+  "split": "practice"
+ },
+ "skin-13": {
+  "A": "top_rated",
+  "B": "combined",
+  "split": "practice"
+ },
+ "skin-15": {
+  "A": "combined",
+  "B": "top_rated",
+  "split": "practice"
+ },
+ "skin-16": {
+  "A": "combined",
+  "B": "top_rated",
+  "split": "practice"
+ },
+ "skin-18": {
+  "A": "top_rated",
+  "B": "combined",
+  "split": "practice"
+ },
+ "skin-19": {
+  "A": "top_rated",
+  "B": "combined",
+  "split": "practice"
+ }
+}

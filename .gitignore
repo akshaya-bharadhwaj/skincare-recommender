@@ -8,3 +8,5 @@ __pycache__/
 /eval/marking_sheet*.xlsx
 /eval/answer_runs.json
 /.streamlit/secrets.toml
+/eval/compare_sheet*.xlsx
+/eval/marking_sheet_marked.xlsx

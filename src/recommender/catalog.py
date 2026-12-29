@@ -13,7 +13,7 @@ _PAIR = re.compile(r"\b(?:shampoo|cleanser)\s*(?:and|&|\+)\s*(?:conditioner|tone
 _TWO_IN_ONE = re.compile(r"\b[2-5]\s?-?\s?in\s?-?\s?(?:1|one)\b", re.I)
 _SIZE = re.compile(r"\(?\bpacks? of \d+\)?|\b\d+[- ](?:pack|count|ct)\b|\b\d+(?:\.\d+)?\s*(?:fl\.?\s*)?(?:oz|ounces?|ml|g|grams?|l|liters?)\b\.?", re.I)
 
-# Not a sensible recommendation for sensitive skin, whatever the ingredients say.
+# Not a sensible recommendation for an everyday skincare app, whatever the ingredients say.
 _EXCLUDED = re.compile(r"slimming|diarrhea|fat[- ]burn|cellulite|breast (?:enlarg|enhanc|size|lift|firm)|lift the breast|pheromone|(?:skin )?(?:bleach|whiten|lighten)ing", re.I)
 
 # First match wins, so specific types come before general ones.

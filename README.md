@@ -1,9 +1,9 @@
-# Sensitive skin and scalp recommender
+# Skincare and haircare recommender
 
-Recommends skincare and haircare for sensitive skin and scalps, checks ingredient lists in code,
+Recommends skincare and haircare for any skin or hair type, checks ingredient lists in code,
 and backs each pick with real reviews. It suggests products only; it does not diagnose or treat.
 
-**Status:** the app works locally and is not online yet. Match-quality results are waiting for hand marks.
+**Status:** the app works locally and is not online yet. A side-by-side test of match quality is still to come.
 
 ## Run it
 
@@ -75,6 +75,16 @@ python scripts/06_run_eval.py answers   # full answers for the set-aside questio
 python scripts/07_make_sheet.py         # blind marking sheet
 python scripts/08_score.py              # results, once the sheet is marked
 ```
+
+### Results so far
+
+- **Gemini's reading:** the right kind of question in 50 of 50, and every filter right in 41 of 42. The questions and the
+  prompt had the same author, so real users will word things in ways this doesn't cover.
+- **Ingredient checks:** a top-rated list filtered only by type and price broke the ingredient request in 36 of 54 picks,
+  ours in 0 of 54. Both were judged by this project's own rules.
+- **Match quality:** not known yet. One person marked 158 products from 20 questions and marked every one a good match, for
+  all four search versions, so the marks can't show which version is better. `scripts/10_compare.py` makes a blind
+  side-by-side test instead.
 
 ## Known limits
 

@@ -1,0 +1,142 @@
+{
+ "reading": {
+  "questions": 50,
+  "intent_right": 50,
+  "with_filters": 42,
+  "group": 42,
+  "product_types": 41,
+  "max_price": 42,
+  "fragrance_free": 42,
+  "avoid": 42,
+  "mistakes": [
+   "hair-04: Shampoo for flakes that doesn't dry out my hair"
+  ]
+ },
+ "ingredient_checks": {
+  "picks": 54,
+  "unchecked_breaks": 36,
+  "ours_breaks_with_warning": 0,
+  "ours_breaks_silently": 0,
+  "our_picks": 54
+ },
+ "precision_at_3_held_out": {
+  "questions": 12,
+  "top_rated": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "keywords": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "vectors": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "combined": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ "combined_minus_held_out": {
+  "top_rated": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "keywords": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "vectors": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "precision_at_3_practice": {
+  "questions": 8,
+  "top_rated": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "keywords": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "vectors": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "combined": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ "combined_minus_practice": {
+  "top_rated": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "keywords": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "vectors": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "precision_at_3_all": {
+  "questions": 20,
+  "top_rated": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "keywords": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "vectors": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "combined": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ "combined_minus_all": {
+  "top_rated": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "keywords": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "vectors": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ }
+}

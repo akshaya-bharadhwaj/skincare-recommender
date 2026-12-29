@@ -3,6 +3,8 @@
 Type what you need, such as *"fragrance-free moisturizer for dry skin under $20"*, and get up to three products. Each one
 comes with an ingredient check and quotes from real reviews, including a complaint when there is one.
 
+**[Try the live app](https://skincare-app-3qxftiltxjxk5erfhydymx.streamlit.app/)** (free hosting, so it may take a minute to wake up)
+
 ![The app answering a question about a fragrance-free moisturizer](docs/demo.gif)
 
 **The main idea:** the language model never decides what is safe to recommend. Plain Python code checks prices and

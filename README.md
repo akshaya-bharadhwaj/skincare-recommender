@@ -3,7 +3,7 @@
 Recommends skincare and haircare for sensitive skin and scalps, checks ingredient lists in code,
 and backs each pick with real reviews. It suggests products only; it does not diagnose or treat.
 
-**Status:** steps 1 to 4 of 6 are done; step 5 (testing) is waiting for hand marks.
+**Status:** the app works locally and is not online yet. Match-quality results are waiting for hand marks.
 
 ## Run it
 
@@ -17,6 +17,7 @@ python scripts/03_build_index.py      # embeddings, 10+ minutes on a CPU; can be
 python scripts/04_try_search.py       # 10 sample questions
 export GEMINI_API_KEY=your-key        # free key from Google AI Studio
 python scripts/05_ask.py 'fragrance-free lotion under $20'
+streamlit run app.py                  # the web app
 pytest
 ```
 
@@ -51,6 +52,12 @@ qualify. Before anything is shown, `src/recommender/answer.py` checks that:
 
 Gemini gets one retry with the list of problems. Whatever still fails is removed. Medical questions get no products. If the
 free quota runs out, the app shows plain search results.
+
+## App
+
+`app.py` is a Streamlit page. It works without a Gemini key, but then shows plain search results. Repeated questions are
+answered from a one-day cache, and each visit is limited to 15 questions, so one visitor can't use up the free quota.
+In tests it used under 500 MB of memory.
 
 ## Testing
 

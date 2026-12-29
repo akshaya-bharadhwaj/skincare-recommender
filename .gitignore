@@ -7,3 +7,4 @@ __pycache__/
 # These hold review text, so they stay out of the repo too.
 /eval/marking_sheet*.xlsx
 /eval/answer_runs.json
+/.streamlit/secrets.toml

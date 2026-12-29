@@ -16,6 +16,8 @@ CONDITION_NOTE = ("You mentioned a skin or scalp condition. These are everyday p
 _CONDITION = re.compile(r"eczema|psoriasis|rosacea|dermatitis|dandruff|fungal|keratosis|allerg", re.I)
 OFF_TOPIC_REPLY = "I can only help with skincare and haircare products. Try something like \"fragrance-free lotion under $20\"."
 NOTHING_FITS = "Nothing in the catalog meets all of those requirements. Try a higher budget or fewer restrictions."
+NOT_SUITED = ("Some products passed your filters, but their reviews don't suggest they suit what you described, so I left them "
+              "out. Try describing it differently or loosening a filter.")
 
 INSTRUCTIONS = """You explain product picks using customer reviews. You get a request, some products and their reviews.
 
@@ -222,7 +224,7 @@ def recommend(question, searcher, ask=llm.ask_json, reviews_per_product=5):
     if not picks and set(skipped) < set(products):  # the explanations failed, not the products
         picks = [Pick(r.product, r.warnings) for label, r in products.items() if label not in skipped][:3]
     if not picks:
-        return Answer(NOTHING_FITS, notes=notes, blocked=blocked, request=request)
+        return Answer(NOT_SUITED, notes=notes, blocked=blocked, request=request)
     return Answer(picks=picks, notes=notes, blocked=blocked, request=request)
 
 

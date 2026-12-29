@@ -1,5 +1,6 @@
 """Find products: filter first, then rank by meaning, keywords and rating. No LLM here."""
 from dataclasses import dataclass, field
+import threading
 
 import numpy as np
 import pandas as pd
@@ -54,6 +55,9 @@ def ingredient_tier(product, request):
     return None, []
 
 
+_ONE_AT_A_TIME = threading.Lock()
+
+
 class Searcher:
     def __init__(self, products, reviews, product_vectors, review_vectors, embed_query):
         self.products = products.reset_index(drop=True)
@@ -85,6 +89,10 @@ class Searcher:
         return scores
 
     def search(self, request, k=3, weights=WEIGHTS):
+        with _ONE_AT_A_TIME:  # visitors take turns (well under a second each), so memory stays low
+            return self._search(request, k, weights)
+
+    def _search(self, request, k, weights):
         p = self.products
         keep = np.ones(len(p), dtype=bool)
         if request.group:

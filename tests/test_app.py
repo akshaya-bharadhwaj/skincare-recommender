@@ -44,10 +44,10 @@ def text(page):
 def test_ingredient_claim_shows_only_without_a_warning(ask):
     request = Request("lotion", fragrance_free=True)
     clean = text(ask(Answer(picks=[Pick(PRODUCT, [])], request=request)))
-    assert "✓ No fragrance" in clean and "Open Beauty Facts" in clean
+    assert "No fragrance" in clean and "Open Beauty Facts" in clean
     st.cache_data.clear()
     warned = text(ask(Answer(picks=[Pick(PRODUCT, ["contains Parfum"])], request=request)))
-    assert "✓ No fragrance" not in warned and "Contains Parfum" in warned
+    assert "No fragrance" not in warned and "Contains Parfum" in warned
 
 
 def test_product_text_is_not_treated_as_markup(ask):

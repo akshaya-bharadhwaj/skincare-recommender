@@ -48,6 +48,7 @@ Gemini turns the question into filters and explains the products that search pic
 qualify. Before anything is shown, `src/recommender/answer.py` checks that:
 
 - every product and quote is real, and each quote is word for word in a review of that product;
+- no quote says a product cured or improved a medical condition;
 - the text makes no medical, price or ingredient claims, and doesn't say "many" based on one review.
 
 Gemini gets one retry with the list of problems. Whatever still fails is removed. Medical questions get no products. If the
@@ -57,7 +58,10 @@ free quota runs out, the app shows plain search results.
 
 `app.py` is a Streamlit page. It works without a Gemini key, but then shows plain search results. Repeated questions are
 answered from a one-day cache, and each visit is limited to 15 questions, so one visitor can't use up the free quota.
-In tests it used under 500 MB of memory.
+With five visitors at once it peaked at about 545 MB of memory.
+
+`python scripts/09_make_app_folder.py <folder>` gathers what the live version needs. That folder includes review text, so it
+belongs in a private repository. The font is Schibsted Grotesk (SIL Open Font License, in `static/`).
 
 ## Testing
 

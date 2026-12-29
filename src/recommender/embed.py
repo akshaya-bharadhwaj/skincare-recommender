@@ -11,7 +11,7 @@ QUERY_PREFIX = "Represent this sentence for searching relevant passages: "
 @lru_cache(maxsize=1)
 def _model(threads=None):
     from fastembed import TextEmbedding
-    return TextEmbedding(MODEL, threads=threads)
+    return TextEmbedding(MODEL, threads=threads, enable_cpu_mem_arena=False)
 
 
 def _unit(vectors):
@@ -23,5 +23,6 @@ def embed_passages(texts, batch_size=8, threads=None):
     return _unit(list(_model(threads).embed(texts, batch_size=batch_size)))
 
 
+@lru_cache(maxsize=256)  # one question is looked up several times
 def embed_query(text):
-    return _unit(list(_model().embed([QUERY_PREFIX + text])))[0]
+    return _unit(list(_model(1).embed([QUERY_PREFIX + text])))[0]

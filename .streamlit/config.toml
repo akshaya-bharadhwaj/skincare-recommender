@@ -1,9 +1,23 @@
+[server]
+enableStaticServing = true
+
 [theme]
 base = "light"
-primaryColor = "#2F6B5E"
-backgroundColor = "#FBFAF7"
-secondaryBackgroundColor = "#EFEDE6"
-textColor = "#23302C"
+font = "Schibsted, sans-serif"
+primaryColor = "#6B2E24"
+backgroundColor = "#FFF8F3"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#33211D"
+linkColor = "#8A3B28"
+borderColor = "#EBCDBD"
+baseRadius = "6px"
+baseFontSize = 17
+
+[[theme.fontFaces]]
+family = "Schibsted"
+url = "app/static/schibsted-grotesk-latin-wght-normal.woff2"
+weight = "400 900"
+style = "normal"
 
 [browser]
 gatherUsageStats = false

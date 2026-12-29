@@ -107,3 +107,12 @@ def test_long_reviews_end_on_a_sentence():
 def test_mentioning_a_condition_adds_a_note():
     result = answer.recommend("lotion for my eczema", FakeSearcher(), ask=fake_llm(FILTERS, reply()))
     assert answer.CONDITION_NOTE in result.notes
+
+
+def test_blocks_quotes_that_say_a_condition_improved():
+    from recommender.answer import quote_problem
+    check = lambda text: quote_problem({"review": "R1", "text": text}, {"R1": {"rating": 5, "text": text}})
+    assert check("Keeps my son's eczema under control.")
+    assert check("cradle cap type patches and this has helped a lot")
+    assert check("I have eczema and this feels light on my skin") is None
+    assert check("It did not help my dandruff at all") is None

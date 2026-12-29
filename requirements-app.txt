@@ -1,0 +1,7 @@
+# Exact versions, because newer onnxruntime used about 100 MB more memory in tests
+streamlit==1.69.0
+pandas==3.0.5
+pyarrow==26.0.1
+numpy==2.5.3
+fastembed==0.10.0
+onnxruntime==1.29.0

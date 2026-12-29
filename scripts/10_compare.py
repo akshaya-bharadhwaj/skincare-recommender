@@ -41,9 +41,9 @@ def make():
     def describe(ids, question):
         lines = []
         for n, pid in enumerate(ids, 1):
-            seen = searcher.evidence(question, pid, 1)
-            quote = f"\n    \"{cut(seen.iloc[0].text, 130)}\"" if len(seen) else ""
-            lines.append(f"{n}. {cut(products.loc[pid].title, 85)}{quote}")
+            seen = searcher.evidence(question, pid, 2)  # the closest positive review and the closest critical one
+            quotes = "".join(f"\n    {r.rating}/5: {cut(r.text, 110)}" for r in seen.itertuples())
+            lines.append(f"{n}. {cut(products.loc[pid].title, 85)}{quotes}")
         return "\n\n".join(lines)
 
     book = Workbook()
@@ -71,7 +71,7 @@ def make():
     for row in ws.iter_rows(min_row=3):
         row[1].font = Font(name="Arial", size=11, bold=True)
         row[4].fill = PatternFill("solid", fgColor="FFF2CC")
-        ws.row_dimensions[row[0].row].height = 215
+        ws.row_dimensions[row[0].row].height = 260
     ws.row_dimensions[1].height = 34
     for letter, width in zip("BCDE", (28, 58, 58, 16)):
         ws.column_dimensions[letter].width = width

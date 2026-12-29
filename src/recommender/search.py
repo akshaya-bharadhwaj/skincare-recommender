@@ -84,7 +84,7 @@ class Searcher:
                 scores[i] = np.sort(similarity[rows])[-3:].sum() / 3
         return scores
 
-    def search(self, request, k=3):
+    def search(self, request, k=3, weights=WEIGHTS):
         p = self.products
         keep = np.ones(len(p), dtype=bool)
         if request.group:
@@ -109,7 +109,7 @@ class Searcher:
             "keywords": self.keywords.scores(request.text)[rows],
             "rating": self.rating[rows],
         }
-        score = sum(WEIGHTS[name] * _points(values) for name, values in signals.items())
+        score = sum(weights.get(name, 0) * _points(values) for name, values in signals.items())
         # Strict matches always come first. Warned products only fill the gaps that are left.
         order = sorted(range(len(rows)), key=lambda j: (candidates[j][1], -score[j]))
         return [Result(p.iloc[rows[j]].to_dict(), float(score[j]), candidates[j][2]) for j in order[:k]]

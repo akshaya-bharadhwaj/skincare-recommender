@@ -4,3 +4,6 @@
 __pycache__/
 .pytest_cache/
 .venv/
+# These hold review text, so they stay out of the repo too.
+/eval/marking_sheet*.xlsx
+/eval/answer_runs.json

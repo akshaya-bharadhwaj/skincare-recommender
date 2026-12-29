@@ -3,7 +3,7 @@
 Recommends skincare and haircare for sensitive skin and scalps, checks ingredient lists in code,
 and backs each pick with real reviews. It suggests products only; it does not diagnose or treat.
 
-**Status:** steps 1 to 4 of 6 (clean data tables, ingredient rules, search, LLM answers) are done.
+**Status:** steps 1 to 4 of 6 are done; step 5 (testing) is waiting for hand marks.
 
 ## Run it
 
@@ -51,6 +51,19 @@ qualify. Before anything is shown, `src/recommender/answer.py` checks that:
 
 Gemini gets one retry with the list of problems. Whatever still fails is removed. Medical questions get no products. If the
 free quota runs out, the app shows plain search results.
+
+## Testing
+
+`eval/questions.json` has 50 questions: 20 skincare, 20 haircare and 10 that should get no products. 15 were set aside at
+random before any results were seen.
+
+```bash
+python scripts/06_run_eval.py search    # top-rated, keywords, vectors and combined, with the same filters
+python scripts/06_run_eval.py reading   # Gemini's filters compared with the correct ones
+python scripts/06_run_eval.py answers   # full answers for the set-aside questions
+python scripts/07_make_sheet.py         # blind marking sheet
+python scripts/08_score.py              # results, once the sheet is marked
+```
 
 ## Known limits
 

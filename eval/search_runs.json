@@ -1,0 +1,1155 @@
+{
+ "runs": [
+  {
+   "id": "skin-01",
+   "split": "held_out",
+   "kind": "recommend",
+   "results": {
+    "top_rated": [
+     "B0B8GTHTBY",
+     "B0000536EX",
+     "B0BJWJ3K4V"
+    ],
+    "keywords": [
+     "B0CHNBCWC2",
+     "B0B8QNTQV8",
+     "B0057T4QJK"
+    ],
+    "vectors": [
+     "B09VVBFF1R",
+     "B0C5F6XGJK",
+     "B0B8GTHTBY"
+    ],
+    "combined": [
+     "B0C5F6XGJK",
+     "B09VVBFF1R",
+     "B07GDVJ434"
+    ]
+   },
+   "warned": []
+  },
+  {
+   "id": "skin-02",
+   "split": "practice",
+   "kind": "recommend",
+   "results": {
+    "top_rated": [
+     "B0C4ZLMF5P",
+     "B0B8GTHTBY",
+     "B07DTF3TKG"
+    ],
+    "keywords": [
+     "B0057T4QJK",
+     "B0BFGSF6FG",
+     "B00SD8I97C"
+    ],
+    "vectors": [
+     "B0057T4QJK",
+     "B0C1N889XC",
+     "B00UOLC13Y"
+    ],
+    "combined": [
+     "B0057T4QJK",
+     "B08K63L6F1",
+     "B0772P4NWJ"
+    ]
+   },
+   "warned": []
+  },
+  {
+   "id": "skin-03",
+   "split": "practice",
+   "kind": "recommend",
+   "results": {
+    "top_rated": [
+     "B0B8GTHTBY",
+     "B07DTF3TKG",
+     "B00AYSBR96"
+    ],
+    "keywords": [
+     "B07DTF3TKG",
+     "B09MNWGM4P",
+     "B09GPZB5KG"
+    ],
+    "vectors": [
+     "B0BXFCTCDM",
+     "B07J2T48R9",
+     "B0B8QNTQV8"
+    ],
+    "combined": [
+     "B0BXFCTCDM",
+     "B07DTF3TKG",
+     "B09GPZB5KG"
+    ]
+   },
+   "warned": []
+  },
+  {
+   "id": "skin-04",
+   "split": "practice",
+   "kind": "recommend",
+   "results": {
+    "top_rated": [
+     "B09BL3QM4Q",
+     "B004RRGC0O",
+     "B00OO0D8TW"
+    ],
+    "keywords": [
+     "B06X6NLTJX",
+     "B00B4C35IW",
+     "B087DPTTXC"
+    ],
+    "vectors": [
+     "B07ZVYMCFS",
+     "B0CCKBVF6Y",
+     "B06X6NLTJX"
+    ],
+    "combined": [
+     "B0CCKBVF6Y",
+     "B06X6NLTJX",
+     "B07ZVYMCFS"
+    ]
+   },
+   "warned": []
+  },
+  {
+   "id": "skin-05",
+   "split": "practice",
+   "kind": "recommend",
+   "results": {
+    "top_rated": [
+     "B09BL3QM4Q",
+     "B004RRGC0O",
+     "B005F0C7XS"
+    ],
+    "keywords": [
+     "B00BLNTF9C",
+     "B005CYJRCQ",
+     "B00652Y6MK"
+    ],
+    "vectors": [
+     "B00UOLD4DK",
+     "B0B5SSSHBS",
+     "B08CL3VJ93"
+    ],
+    "combined": [
+     "B0B5SSSHBS",
+     "B00652Y6MK",
+     "B005CYJRCQ"
+    ]
+   },
+   "warned": []
+  },
+  {
+   "id": "skin-06",
+   "split": "practice",
+   "kind": "recommend",
+   "results": {
+    "top_rated": [
+     "B09BL3QM4Q",
+     "B005ZOWEMS",
+     "B0C23KTSCX"
+    ],
+    "keywords": [
+     "B08Q2WDK2B",
+     "B0757554RB",
+     "B0C23KTSCX"
+    ],
+    "vectors": [
+     "B086MKRDCL",
+     "B0786PGHFB",
+     "B08Q2WDK2B"
+    ],
+    "combined": [
+     "B08Q2WDK2B",
+     "B0786PGHFB",
+     "B0C23KTSCX"
+    ]
+   },
+   "warned": []
+  },
+  {
+   "id": "skin-07",
+   "split": "practice",
+   "kind": "recommend",
+   "results": {
+    "top_rated": [
+     "B097NJ3KL4",
+     "B01KJGUUHM",
+     "B00JZHCJLM"
+    ],
+    "keywords": [
+     "B002Y26RU4",
+     "B00V73ZXPG",
+     "B0013OKSAY"
+    ],
+    "vectors": [
+     "B0877PQZ8G",
+     "B0014Y364S",
+     "B00V73ZXPG"
+    ],
+    "combined": [
+     "B0877PQZ8G",
+     "B00JZHCJLM",
+     "B00V73ZXPG"
+    ]
+   },
+   "warned": []
+  },
+  {
+   "id": "skin-08",
+   "split": "practice",
+   "kind": "recommend",
+   "results": {
+    "top_rated": [
+     "B0C8QCSZW4",
+     "B08LR42YZG",
+     "B085SDM6PL"
+    ],
+    "keywords": [
+     "B07HS43JZP",
+     "B0BF3831F6",
+     "B0C8QCSZW4"
+    ],
+    "vectors": [
+     "B07HS43JZP",
+     "B0C8QCSZW4",
+     "B09S445V18"
+    ],
+    "combined": [
+     "B0C8QCSZW4",
+     "B07HS43JZP",
+     "B09S445V18"
+    ]
+   },
+   "warned": []
+  },
+  {
+   "id": "skin-09",
+   "split": "held_out",
+   "kind": "recommend",
+   "results": {
+    "top_rated": [
+     "B09NNDR3C9",
+     "B09K14RSQB",
+     "B0C243BX78"
+    ],
+    "keywords": [
+     "B0075BEV48",
+     "B01ABM71JY",
+     "B000X7ST9Y"
+    ],
+    "vectors": [
+     "B0075BEV48",
+     "B07Q6D1KM6",
+     "B01MT3PG83"
+    ],
+    "combined": [
+     "B0075BEV48",
+     "B01MT3PG83",
+     "B07Q6D1KM6"
+    ]
+   },
+   "warned": []
+  },
+  {
+   "id": "skin-10",
+   "split": "practice",
+   "kind": "recommend",
+   "results": {
+    "top_rated": [
+     "B09K14RSQB",
+     "B079HM79WJ",
+     "B01699LCZM"
+    ],
+    "keywords": [
+     "B000NOFZFS",
+     "B09K14RSQB",
+     "B07NJ9MY1F"
+    ],
+    "vectors": [
+     "B09K14RSQB",
+     "B00F1D56HI",
+     "B09TVNCRR7"
+    ],
+    "combined": [
+     "B09K14RSQB",
+     "B07NJ9MY1F",
+     "B00F1D56HI"
+    ]
+   },
+   "warned": []
+  },
+  {
+   "id": "skin-11",
+   "split": "practice",
+   "kind": "recommend",
+   "results": {
+    "top_rated": [
+     "B09NNDR3C9",
+     "B09K14RSQB",
+     "B0C243BX78"
+    ],
+    "keywords": [
+     "B00RTHIHU2",
+     "B091PN4NTM",
+     "B086HX1QQN"
+    ],
+    "vectors": [
+     "B00RTHIHU2",
+     "B000AO2NXS",
+     "B07B4PQRJ2"
+    ],
+    "combined": [
+     "B00RTHIHU2",
+     "B000AO2NXS",
+     "B01MT3PG83"
+    ]
+   },
+   "warned": []
+  },
+  {
+   "id": "skin-12",
+   "split": "held_out",
+   "kind": "recommend",
+   "results": {
+    "top_rated": [
+     "B0993XQFP7",
+     "B0047ENKDE",
+     "B00012NDH4"
+    ],
+    "keywords": [
+     "B081D9TZX3",
+     "B08BZV3SX8",
+     "B07ZPHL48R"
+    ],
+    "vectors": [
+     "B081D9TZX3",
+     "B00012NDH4",
+     "B0BC18MK3S"
+    ],
+    "combined": [
+     "B00012NDH4",
+     "B081D9TZX3",
+     "B0993XQFP7"
+    ]
+   },
+   "warned": []
+  },
+  {
+   "id": "skin-13",
+   "split": "practice",
+   "kind": "recommend",
+   "results": {
+    "top_rated": [
+     "B0076NU9TG",
+     "B071S9XC14",
+     "B0BTCPXXY1"
+    ],
+    "keywords": [
+     "B00NU8MQ3S",
+     "B071S9XC14",
+     "B0BTCPXXY1"
+    ],
+    "vectors": [
+     "B071S9XC14",
+     "B00NU8MQ3S",
+     "B0076NU9TG"
+    ],
+    "combined": [
+     "B00NU8MQ3S",
+     "B071S9XC14",
+     "B0076NU9TG"
+    ]
+   },
+   "warned": []
+  },
+  {
+   "id": "skin-14",
+   "split": "held_out",
+   "kind": "recommend",
+   "results": {
+    "top_rated": [
+     "B0BLY513NF",
+     "B09YGNWTM6",
+     "B016SE5E7U"
+    ],
+    "keywords": [
+     "B01MRO5U19",
+     "B09HGHMT67",
+     "B0BRHYVPJ6"
+    ],
+    "vectors": [
+     "B0BZW7M81M",
+     "B09NBS7V3M",
+     "B08RR1H5W1"
+    ],
+    "combined": [
+     "B0BZW7M81M",
+     "B0BLY513NF",
+     "B09KKX28BB"
+    ]
+   },
+   "warned": []
+  },
+  {
+   "id": "skin-15",
+   "split": "practice",
+   "kind": "recommend",
+   "results": {
+    "top_rated": [
+     "B0BLY513NF",
+     "B016SE5E7U",
+     "B09KKX28BB"
+    ],
+    "keywords": [
+     "B0BLY513NF",
+     "B0786QVT2J",
+     "B016SE5E7U"
+    ],
+    "vectors": [
+     "B0BLY513NF",
+     "B08RR1H5W1",
+     "B016SE5E7U"
+    ],
+    "combined": [
+     "B0BLY513NF",
+     "B016SE5E7U",
+     "B08RR1H5W1"
+    ]
+   },
+   "warned": []
+  },
+  {
+   "id": "skin-16",
+   "split": "practice",
+   "kind": "recommend",
+   "results": {
+    "top_rated": [
+     "B07SJ1DCPB",
+     "B00NDJCBDY",
+     "B074ZLQJPX"
+    ],
+    "keywords": [
+     "B074ZLQJPX",
+     "B0913KRB3R",
+     "B005M31I4C"
+    ],
+    "vectors": [
+     "B0913KRB3R",
+     "B005M31I4C",
+     "B09QH12664"
+    ],
+    "combined": [
+     "B0913KRB3R",
+     "B005M31I4C",
+     "B0BT9SMM6K"
+    ]
+   },
+   "warned": []
+  },
+  {
+   "id": "skin-17",
+   "split": "held_out",
+   "kind": "recommend",
+   "results": {
+    "top_rated": [
+     "B07K923LR5",
+     "B0C3TZLWHX",
+     "B00S8Q2O2A"
+    ],
+    "keywords": [
+     "B00006FE2Z",
+     "B004UJ637G",
+     "B09QSQ52DR"
+    ],
+    "vectors": [
+     "B00006FE2Z",
+     "B004UJ637G",
+     "B00012NKGS"
+    ],
+    "combined": [
+     "B00006FE2Z",
+     "B004UJ637G",
+     "B005M31X88"
+    ]
+   },
+   "warned": []
+  },
+  {
+   "id": "skin-18",
+   "split": "practice",
+   "kind": "recommend",
+   "results": {
+    "top_rated": [
+     "B0C715ZGJ8",
+     "B0029PT4KG",
+     "B004LRR3V2"
+    ],
+    "keywords": [
+     "B09VD6SV6Z",
+     "B0821K2K3P",
+     "B09QGZ23T7"
+    ],
+    "vectors": [
+     "B09211GC3R",
+     "B083QP4K58",
+     "B00BRMN23C"
+    ],
+    "combined": [
+     "B09211GC3R",
+     "B08CMV8VXX",
+     "B083QP4K58"
+    ]
+   },
+   "warned": []
+  },
+  {
+   "id": "skin-19",
+   "split": "practice",
+   "kind": "recommend",
+   "results": {
+    "top_rated": [
+     "B00BZ1QN2C",
+     "B01N8TVVM6",
+     "B08QPN6F8X"
+    ],
+    "keywords": [
+     "B08QPN6F8X",
+     "B09JFQYHWS",
+     "B09BLYYB6M"
+    ],
+    "vectors": [
+     "B000ZEA6WS",
+     "B09W8WJYCD",
+     "B01MXEMDL1"
+    ],
+    "combined": [
+     "B000ZEA6WS",
+     "B01MXEMDL1",
+     "B08QPN6F8X"
+    ]
+   },
+   "warned": []
+  },
+  {
+   "id": "skin-20",
+   "split": "held_out",
+   "kind": "recommend",
+   "results": {
+    "top_rated": [
+     "B0C4ZLMF5P",
+     "B0B8GTHTBY",
+     "B07DTF3TKG"
+    ],
+    "keywords": [
+     "B0B8GTHTBY",
+     "B07YDZ6J8V",
+     "B00E9IDQ14"
+    ],
+    "vectors": [
+     "B0877P99FR",
+     "B001E96L68",
+     "B0057T4QJK"
+    ],
+    "combined": [
+     "B0877P99FR",
+     "B0057T4QJK",
+     "B001E96L68"
+    ]
+   },
+   "warned": []
+  },
+  {
+   "id": "hair-01",
+   "split": "practice",
+   "kind": "recommend",
+   "results": {
+    "top_rated": [
+     "B074VLGVJ3",
+     "B0C5XDMG4V",
+     "B09KP5MD2Y"
+    ],
+    "keywords": [
+     "B00J42X20A",
+     "B07B4MZ7QX",
+     "B07HMJTH7G"
+    ],
+    "vectors": [
+     "B00KJP8Y68",
+     "B0BTGW4Q4T",
+     "B082BV14W3"
+    ],
+    "combined": [
+     "B07HMJTH7G",
+     "B00KJP8Y68",
+     "B00692RRI6"
+    ]
+   },
+   "warned": []
+  },
+  {
+   "id": "hair-02",
+   "split": "held_out",
+   "kind": "recommend",
+   "results": {
+    "top_rated": [
+     "B01MZHYW4F",
+     "B000GUKTK0",
+     "B0C5BHPPR2"
+    ],
+    "keywords": [
+     "B00028PCQW",
+     "B01MZHYW4F",
+     "B0BCJ62RKP"
+    ],
+    "vectors": [
+     "B01MZHYW4F",
+     "B0BCJ62RKP",
+     "B00028PCQW"
+    ],
+    "combined": [
+     "B01MZHYW4F",
+     "B0BCJ62RKP",
+     "B00028PCQW"
+    ]
+   },
+   "warned": []
+  },
+  {
+   "id": "hair-03",
+   "split": "practice",
+   "kind": "recommend",
+   "results": {
+    "top_rated": [
+     "B00641UCY8",
+     "B091H2RNK3",
+     "B0CF56B5N2"
+    ],
+    "keywords": [
+     "B00KJP8Y68",
+     "B071DW92PC",
+     "B00641UCY8"
+    ],
+    "vectors": [
+     "B00KJP8Y68",
+     "B0838P7RDM",
+     "B000OLQ2HK"
+    ],
+    "combined": [
+     "B00KJP8Y68",
+     "B0838P7RDM",
+     "B091H2RNK3"
+    ]
+   },
+   "warned": []
+  },
+  {
+   "id": "hair-04",
+   "split": "held_out",
+   "kind": "recommend",
+   "results": {
+    "top_rated": [
+     "B0B99SQHMN",
+     "B074VLGVJ3",
+     "B07XH4T7CG"
+    ],
+    "keywords": [
+     "B00692RRI6",
+     "B0014CZEDG",
+     "B07XB3F3FT"
+    ],
+    "vectors": [
+     "B0BCJ62RKP",
+     "B00KJP8Y68",
+     "B07HMJTH7G"
+    ],
+    "combined": [
+     "B00KJP8Y68",
+     "B00UB6FT54",
+     "B00692RRI6"
+    ]
+   },
+   "warned": []
+  },
+  {
+   "id": "hair-05",
+   "split": "practice",
+   "kind": "recommend",
+   "results": {
+    "top_rated": [
+     "B0B99SQHMN",
+     "B074VLGVJ3",
+     "B07XH4T7CG"
+    ],
+    "keywords": [
+     "B001E767E6",
+     "B00TBJSJV8",
+     "B007YOEP5Q"
+    ],
+    "vectors": [
+     "B007YOEP5Q",
+     "B082YGK39W",
+     "B00TBJSJV8"
+    ],
+    "combined": [
+     "B00TBJSJV8",
+     "B007YOEP5Q",
+     "B082YGK39W"
+    ]
+   },
+   "warned": []
+  },
+  {
+   "id": "hair-06",
+   "split": "held_out",
+   "kind": "recommend",
+   "results": {
+    "top_rated": [
+     "B0B99SQHMN",
+     "B00641UCY8",
+     "B091H2RNK3"
+    ],
+    "keywords": [
+     "B0CC6S5KL2",
+     "B07CMBF71V",
+     "B0838P7RDM"
+    ],
+    "vectors": [
+     "B00KJP8Y68",
+     "B0838P7RDM",
+     "B076B49ZD6"
+    ],
+    "combined": [
+     "B00KJP8Y68",
+     "B07HMJTH7G",
+     "B0838P7RDM"
+    ]
+   },
+   "warned": []
+  },
+  {
+   "id": "hair-07",
+   "split": "practice",
+   "kind": "recommend",
+   "results": {
+    "top_rated": [
+     "B084LJ45YN",
+     "B0CB1W2W2Y",
+     "B00NMM8JYM"
+    ],
+    "keywords": [
+     "B09PW4XNLT",
+     "B01M8JTTOC",
+     "B00GTBZOVE"
+    ],
+    "vectors": [
+     "B01MXGP5DM",
+     "B084LJ45YN",
+     "B0CB1W2W2Y"
+    ],
+    "combined": [
+     "B01MXGP5DM",
+     "B0CB1W2W2Y",
+     "B09PW4XNLT"
+    ]
+   },
+   "warned": []
+  },
+  {
+   "id": "hair-08",
+   "split": "held_out",
+   "kind": "recommend",
+   "results": {
+    "top_rated": [
+     "B0C6FLSJZS",
+     "B084LJ45YN",
+     "B0C9MPWS6L"
+    ],
+    "keywords": [
+     "B091GVWR9H",
+     "B0B6WQDRXM",
+     "B0CB1W2W2Y"
+    ],
+    "vectors": [
+     "B07FNRXR4S",
+     "B01MXGP5DM",
+     "B0128QFSPK"
+    ],
+    "combined": [
+     "B07FNRXR4S",
+     "B0CB1W2W2Y",
+     "B01MXGP5DM"
+    ]
+   },
+   "warned": []
+  },
+  {
+   "id": "hair-09",
+   "split": "practice",
+   "kind": "recommend",
+   "results": {
+    "top_rated": [
+     "B09BG4KRYP",
+     "B00MXZ66VM",
+     "B00IGJNBJY"
+    ],
+    "keywords": [
+     "B09BG4KRYP",
+     "B00MXZ66VM",
+     "B00IGJNBJY"
+    ],
+    "vectors": [
+     "B09BG4KRYP",
+     "B00IGJNBJY",
+     "B00MXZ66VM"
+    ],
+    "combined": [
+     "B09BG4KRYP",
+     "B00MXZ66VM",
+     "B00IGJNBJY"
+    ]
+   },
+   "warned": []
+  },
+  {
+   "id": "hair-10",
+   "split": "practice",
+   "kind": "recommend",
+   "results": {
+    "top_rated": [
+     "B078TP1STR",
+     "B084KN8D22",
+     "B0C78791LR"
+    ],
+    "keywords": [
+     "B0C78791LR",
+     "B084KN8D22",
+     "B00KWT8JZC"
+    ],
+    "vectors": [
+     "B0C78791LR",
+     "B00KWT8JZC",
+     "B09PC49CXJ"
+    ],
+    "combined": [
+     "B0C78791LR",
+     "B00KWT8JZC",
+     "B079ZLMW8B"
+    ]
+   },
+   "warned": []
+  },
+  {
+   "id": "hair-11",
+   "split": "practice",
+   "kind": "recommend",
+   "results": {
+    "top_rated": [
+     "B0BN5KV6XF",
+     "B078TP1STR",
+     "B084KN8D22"
+    ],
+    "keywords": [
+     "B08P3D1D22",
+     "B01N9819J4",
+     "B07CMDWMXG"
+    ],
+    "vectors": [
+     "B07RHW1B9B",
+     "B08P3D1D22",
+     "B01N9819J4"
+    ],
+    "combined": [
+     "B07RHW1B9B",
+     "B08P3D1D22",
+     "B0BN5KV6XF"
+    ]
+   },
+   "warned": []
+  },
+  {
+   "id": "hair-12",
+   "split": "practice",
+   "kind": "recommend",
+   "results": {
+    "top_rated": [
+     "B0BN5KV6XF",
+     "B078TP1STR",
+     "B01BV3KWX4"
+    ],
+    "keywords": [
+     "B01MU56838",
+     "B094NVCBN9",
+     "B07SJ25125"
+    ],
+    "vectors": [
+     "B09J17B92H",
+     "B094NVCBN9",
+     "B079ZLMW8B"
+    ],
+    "combined": [
+     "B094NVCBN9",
+     "B09J17B92H",
+     "B01MU56838"
+    ]
+   },
+   "warned": []
+  },
+  {
+   "id": "hair-13",
+   "split": "practice",
+   "kind": "recommend",
+   "results": {
+    "top_rated": [
+     "B00I32AN4K",
+     "B08ZKW4QZ5",
+     "B09G88RDYD"
+    ],
+    "keywords": [
+     "B01N1RQ9ZH",
+     "B014JEPIKE",
+     "B0815B7F95"
+    ],
+    "vectors": [
+     "B014JEPIKE",
+     "B00I32AN4K",
+     "B09G88RDYD"
+    ],
+    "combined": [
+     "B00I32AN4K",
+     "B014JEPIKE",
+     "B09G88RDYD"
+    ]
+   },
+   "warned": []
+  },
+  {
+   "id": "hair-14",
+   "split": "practice",
+   "kind": "recommend",
+   "results": {
+    "top_rated": [
+     "B00L3O6IQM",
+     "B003TZCQ0U",
+     "B01MDTWC48"
+    ],
+    "keywords": [
+     "B0067BIQJS",
+     "B012DE67IE",
+     "B0785W31NL"
+    ],
+    "vectors": [
+     "B09GN88QH9",
+     "B0785W31NL",
+     "B012DE67IE"
+    ],
+    "combined": [
+     "B012DE67IE",
+     "B082Y7FHYD",
+     "B09GN88QH9"
+    ]
+   },
+   "warned": []
+  },
+  {
+   "id": "hair-15",
+   "split": "held_out",
+   "kind": "recommend",
+   "results": {
+    "top_rated": [
+     "B003TZCQ0U",
+     "B01MDTWC48",
+     "B09JPXW4F9"
+    ],
+    "keywords": [
+     "B09JPXW4F9",
+     "B0861C9DY5",
+     "B07NQG58PQ"
+    ],
+    "vectors": [
+     "B0861C9DY5",
+     "B09JPXW4F9",
+     "B003TZCQ0U"
+    ],
+    "combined": [
+     "B09JPXW4F9",
+     "B0861C9DY5",
+     "B003TZCQ0U"
+    ]
+   },
+   "warned": []
+  },
+  {
+   "id": "hair-16",
+   "split": "practice",
+   "kind": "recommend",
+   "results": {
+    "top_rated": [
+     "B0B5HVXFFD",
+     "B0CD85HYQY",
+     "B084W5Q1RF"
+    ],
+    "keywords": [
+     "B0861S6RNQ",
+     "B0CD85HYQY",
+     "B0861C26YC"
+    ],
+    "vectors": [
+     "B0861C26YC",
+     "B084W5Q1RF",
+     "B0CD85HYQY"
+    ],
+    "combined": [
+     "B0CD85HYQY",
+     "B084W5Q1RF",
+     "B0861C26YC"
+    ]
+   },
+   "warned": []
+  },
+  {
+   "id": "hair-17",
+   "split": "held_out",
+   "kind": "recommend",
+   "results": {
+    "top_rated": [
+     "B0B7KW49DF",
+     "B08WSL13BJ",
+     "B099CJ3R2W"
+    ],
+    "keywords": [
+     "B09YMYDNX8",
+     "B06XGYTLV6",
+     "B071792VHS"
+    ],
+    "vectors": [
+     "B0013KSSIC",
+     "B08BFCXRBP",
+     "B0C6B1P8N2"
+    ],
+    "combined": [
+     "B0013KSSIC",
+     "B0C6B1P8N2",
+     "B0BZWSDJR8"
+    ]
+   },
+   "warned": []
+  },
+  {
+   "id": "hair-18",
+   "split": "practice",
+   "kind": "recommend",
+   "results": {
+    "top_rated": [
+     "B0875VYSKH",
+     "B0C9GR3D4Y",
+     "B004X8KOEC"
+    ],
+    "keywords": [
+     "B08FVNGXSK",
+     "B08L9P2X4M",
+     "B08FVW5LTG"
+    ],
+    "vectors": [
+     "B074ZTDQDL",
+     "B07F2Q3CMT",
+     "B004X8KOEC"
+    ],
+    "combined": [
+     "B004X8KOEC",
+     "B07F2Q3CMT",
+     "B08FVNGXSK"
+    ]
+   },
+   "warned": []
+  },
+  {
+   "id": "hair-19",
+   "split": "practice",
+   "kind": "recommend",
+   "results": {
+    "top_rated": [
+     "B0B7KW49DF",
+     "B0C9GR3D4Y",
+     "B07MM68T85"
+    ],
+    "keywords": [
+     "B0B7KW49DF",
+     "B01I9TJ8B0",
+     "B007W6DT4O"
+    ],
+    "vectors": [
+     "B0B7KW49DF",
+     "B08JG3HN47",
+     "B07MM68T85"
+    ],
+    "combined": [
+     "B0B7KW49DF",
+     "B01I9TJ8B0",
+     "B07MM68T85"
+    ]
+   },
+   "warned": []
+  },
+  {
+   "id": "hair-20",
+   "split": "practice",
+   "kind": "recommend",
+   "results": {
+    "top_rated": [
+     "B08WSL13BJ",
+     "B09KC65PPB",
+     "B0019ROHDO"
+    ],
+    "keywords": [
+     "B008E8VBSU",
+     "B08FVNGXSK",
+     "B08FVW5LTG"
+    ],
+    "vectors": [
+     "B07F2Q3CMT",
+     "B0779HKL1T",
+     "B01IADWVLY"
+    ],
+    "combined": [
+     "B07F2Q3CMT",
+     "B008E8VBSU",
+     "B005F5KBHC"
+    ]
+   },
+   "warned": []
+  },
+  {
+   "id": "other-09",
+   "split": "practice",
+   "kind": "no_match",
+   "results": {
+    "top_rated": [],
+    "keywords": [],
+    "vectors": [],
+    "combined": []
+   },
+   "warned": []
+  },
+  {
+   "id": "other-10",
+   "split": "practice",
+   "kind": "no_match",
+   "results": {
+    "top_rated": [],
+    "keywords": [],
+    "vectors": [],
+    "combined": []
+   },
+   "warned": []
+  }
+ ],
+ "ingredient_checks": {
+  "picks": 54,
+  "unchecked_breaks": 36,
+  "ours_breaks_with_warning": 0,
+  "ours_breaks_silently": 0,
+  "our_picks": 54
+ }
+}
